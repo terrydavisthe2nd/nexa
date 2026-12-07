@@ -5,6 +5,8 @@ app, desktop apps for Windows, macOS and Linux, and a native Android app.
 
 # I do want to state that any other site branded as "nexa" is not ran by me. There was recently a website hosted by someone named "zey" which shutdown recently. I had no control over that site, and I have no plans to put Nexa back up myself anytime soon. Any instances you see using this source code is not under any control by me, and I do not assume responsibility if you trust unknown Nexa instances/any alternative based on Nexa.
 
+the ONLY domains that the offical instance of nexa was ever ran on was **nexa.fish** and **mathtest.lol**, both are defunct. i did NOT own nexa.pm (zeys instance of nexa.)
+
 # https://evilion.xyz
 
 ![Nexa's chat interface with a server, channels, messages and member list](web/public/home/app.png)
